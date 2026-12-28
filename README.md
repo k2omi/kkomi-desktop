@@ -7,7 +7,7 @@
 English · [한국어](README.ko.md)
 
 [![Latest version](https://img.shields.io/github/v/release/k2omi/kkomi-releases?label=version&color=c8602f)](https://github.com/k2omi/kkomi-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/k2omi/kkomi-releases/total?label=downloads&color=c8602f)](https://github.com/k2omi/kkomi-releases/releases)
+[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fkkomi.co.kr%2Fshop%2Fapi%2Fdownloads&query=%24.count&label=downloads&color=c8602f)](https://github.com/k2omi/kkomi-releases/releases)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-555)
 
 <img src="images/kkomi.gif" width="800" alt="kkomi is asked to tidy up receipts, runs to the folder, climbs a ladder, sorts the files and comes back with a table">

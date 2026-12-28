@@ -7,7 +7,7 @@
 [English](README.md) · 한국어
 
 [![최신 버전](https://img.shields.io/github/v/release/k2omi/kkomi-releases?label=version&color=c8602f)](https://github.com/k2omi/kkomi-releases/releases/latest)
-[![다운로드](https://img.shields.io/github/downloads/k2omi/kkomi-releases/total?label=downloads&color=c8602f)](https://github.com/k2omi/kkomi-releases/releases)
+[![다운로드](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fkkomi.co.kr%2Fshop%2Fapi%2Fdownloads&query=%24.count&label=downloads&color=c8602f)](https://github.com/k2omi/kkomi-releases/releases)
 ![Windows 10, 11](https://img.shields.io/badge/Windows-10%20%7C%2011-555)
 
 <img src="images/kkomi-ko.gif" width="800" alt="영수증을 정리해 달라고 하면 꼬미가 폴더로 뛰어가 사다리를 타고 정리한 뒤 표를 가져오는 모습">
