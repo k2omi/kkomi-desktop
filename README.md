@@ -39,7 +39,7 @@ It also searches the web and shows its sources, turns numbers into charts, and c
 - **It works in the folder you choose.** To change a file outside it, it asks first.
 - **You choose how often it asks**: every time, only before deleting or running commands, or never inside the folder. Characters connected to OpenAI check with you once, before they start.
 - **You can go back.** The folder is backed up before each task. Installed programs and anything sent over the internet can't be undone.
-- **What you type, your files and your API key never go to kkomi's server.** What a task needs goes straight to the AI you chose. With **This computer**, your chats never leave your PC.
+- **What you type, your files and your API key never go to kkomi's server.** What a task needs goes straight to the AI you chose. With **This computer**, your chats and files never leave your PC.
 
 ## Dress it up
 
@@ -53,9 +53,9 @@ A fox today, a wizard tomorrow. Everything in the [shop](https://kkomi.co.kr/sho
 
 1. [Download](https://kkomi.co.kr/download/kkomi-Setup.exe) and install.
 2. Pick an AI.
-   - **Chat for free:** choose **This computer** and kkomi downloads an AI that fits your graphics card (2.8 to 7 GB). No API key needed.
-   - **Have files worked on too:** paste an API key from [Claude](https://platform.claude.com/settings/keys) or [OpenAI](https://platform.openai.com/api-keys). You pay them directly for what you use.
-3. Say hello. With an API key, you can also try the practice receipts that come with the app.
+   - **Use it for free:** choose **This computer** and kkomi downloads an AI that fits your graphics card (2.8 to 7 GB). No API key needed.
+   - **For harder jobs:** paste an API key from [Claude](https://platform.claude.com/settings/keys) or [OpenAI](https://platform.openai.com/api-keys). You pay them directly for what you use.
+3. Say hello, or try the practice receipts that come with the app.
 
 Windows may say "Windows protected your PC", because the app isn't code-signed yet. If you downloaded it from the link above, choose **More info**, then **Run anyway**.
 
@@ -63,9 +63,9 @@ Windows may say "Windows protected your PC", because the app isn't code-signed y
 
 **Is it open source?** No. kkomi is free to use, also at work or school, but the source code isn't public. This repository is its home page on GitHub: news, questions and ideas are welcome here.
 
-**Can I use it without an API key?** Yes, for chatting. It runs Gemma 4 on your own computer with [llama.cpp](https://github.com/ggml-org/llama.cpp). It also works without a graphics card, but answers are slow. It is a small AI, so it can be wrong, and it can't work with files yet.
+**Can I use it without an API key?** Yes. It runs Gemma 4 on your own computer with [llama.cpp](https://github.com/ggml-org/llama.cpp). With 8 GB of graphics memory or more, it can also read, organize and edit files. With less, or without a graphics card, it suggests an AI for chatting. It can't delete files or run programs. It is a small AI and can be wrong, so check anything important.
 
-**Can I connect Ollama or LM Studio?** Yes. Type the address under **Own server** in Settings. Other servers that speak the OpenAI format, such as OpenRouter, work too. For now they can only chat.
+**Can I connect Ollama or LM Studio?** Yes. Type the address under **Own server** in Settings. Other servers that speak the OpenAI format, such as OpenRouter, work too. Models that support tool calling can also work with files.
 
 **Mac or Linux?** Not yet, only Windows.
 
